@@ -1,0 +1,1 @@
+CREATE INDEX saved_items_product_idx ON public.saved_items(product_id);
